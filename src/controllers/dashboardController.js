@@ -35,7 +35,7 @@ exports.getDashboardStats = async (req, res) => {
       BasicGallery.countDocuments(),
       Chef.countDocuments(),
       Booking.countDocuments(),
-      Booking.find().sort({ createdAt: -1 }).limit(3), // লেটেস্ট ৩ টা মেসেজ
+      Booking.find().sort({ createdAt: -1 }).limit(6), // লেটেস্ট ৩ টা মেসেজ
     ]);
 
     res.status(200).json({

@@ -4,7 +4,7 @@ const dessertSchema = new mongoose.Schema(
   {
     name: { type: String, required: true },
     price: { type: String, required: true },
-    description: { type: String, required: true }, // CKEditor HTML ডাটা
+    description: { type: String }, // CKEditor HTML ডাটা
     image: { type: String, required: true },
     public_id: { type: String, required: true },
   },
